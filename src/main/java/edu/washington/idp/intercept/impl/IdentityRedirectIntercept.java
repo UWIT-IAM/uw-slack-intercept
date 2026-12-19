@@ -58,7 +58,7 @@ public class IdentityRedirectIntercept implements Predicate<ProfileRequestContex
     public static final boolean NO_WARNING = false;
 
     /** Class logger. */
-    private static Logger log = LoggerFactory.getLogger(WarningIntercept.class);
+    private static Logger log = LoggerFactory.getLogger(IdentityRedirectIntercept.class);
 
     /** Web Client */
     @Nullable private UWHttpClient webClient;
